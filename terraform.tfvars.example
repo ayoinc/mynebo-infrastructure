@@ -1,0 +1,13 @@
+# AWS Configuration
+aws_region   = "us-east-1"
+project_name = "mynebo"
+environment  = "production"
+
+# Database Configuration
+db_password = "MyNebo2024!SecurePassword"
+
+# Application Configuration
+jwt_secret = "MyNebo2024!SuperSecretJWTKey!ChangeInProduction"
+
+# Optional: Custom Domain (uncomment to enable SSL)
+# domain_name = "mynebo.com"
